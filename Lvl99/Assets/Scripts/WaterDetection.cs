@@ -46,4 +46,9 @@ public class WaterDetection : MonoBehaviour
     {
         return isOnWater;
     }
+
+    public float GetOxygenLevel()
+    {
+        return oxygenLevel;
+    }
 }

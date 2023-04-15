@@ -16,6 +16,8 @@ public class Dolphing : MonoBehaviour
     bool isBoosting = false;
     Vector2 moveInput;
     WaterDetection waterDetection;
+    float oxygenLevel;
+    bool isOnWater;
 
     void Start()
     {
@@ -26,6 +28,9 @@ public class Dolphing : MonoBehaviour
     void Update()
     {
         Move();
+        oxygenLevel = waterDetection.GetOxygenLevel();
+        isOnWater = waterDetection.GetIsOnWater();
+        isBoosting = oxygenLevel > 0 && isOnWater ? isBoosting : false;
     }
 
     void OnMove(InputValue value)
@@ -35,7 +40,7 @@ public class Dolphing : MonoBehaviour
 
     void OnBoost(InputValue value)
     {
-        isBoosting = value.isPressed;
+            isBoosting = value.isPressed;
     }
 
     void Move()

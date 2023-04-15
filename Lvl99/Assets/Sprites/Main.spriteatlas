@@ -46,16 +46,33 @@ SpriteAtlas:
     packables:
     - {fileID: 2800000, guid: cbd8b5edefccc6c42ac2fe670a7b8948, type: 3}
     - {fileID: 2800000, guid: 7493277fb5f0f27418a6745d75b3dee1, type: 3}
+    - {fileID: 2800000, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
     bindAsDefault: 1
     isAtlasV2: 0
     cachedData: {fileID: 0}
   m_MasterAtlas: {fileID: 0}
   m_PackedSprites:
+  - {fileID: 1539421086, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
+  - {fileID: 1386751060, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
+  - {fileID: 1164006256, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
+  - {fileID: 1180948043, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
+  - {fileID: 575044912, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
+  - {fileID: 1969676055, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
+  - {fileID: -1075083924, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
+  - {fileID: 720745116, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
   - {fileID: -1676724239, guid: cbd8b5edefccc6c42ac2fe670a7b8948, type: 3}
   - {fileID: 1793591096, guid: cbd8b5edefccc6c42ac2fe670a7b8948, type: 3}
   - {fileID: -1335257545, guid: cbd8b5edefccc6c42ac2fe670a7b8948, type: 3}
   - {fileID: 21300000, guid: 7493277fb5f0f27418a6745d75b3dee1, type: 3}
   m_PackedSpriteNamesToIndex:
+  - DolphinAnimation1_7
+  - DolphinAnimation1_6
+  - DolphinAnimation1_5
+  - DolphinAnimation1_4
+  - DolphinAnimation1_3
+  - DolphinAnimation1_2
+  - DolphinAnimation1_1
+  - DolphinAnimation1_0
   - Tileset_0
   - Tileset_1
   - Tileset_2

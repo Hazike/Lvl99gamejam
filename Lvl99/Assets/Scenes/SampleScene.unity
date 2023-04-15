@@ -14430,6 +14430,7 @@ GameObject:
   - component: {fileID: 1059652739}
   - component: {fileID: 1059652742}
   - component: {fileID: 1059652741}
+  - component: {fileID: 1059652743}
   m_Layer: 0
   m_Name: Dolphin
   m_TagString: Untagged
@@ -14572,7 +14573,7 @@ MonoBehaviour:
   turnForce: 4
   maxMoveSpeed: 6
   maxTurnSpeed: 90
-  boostForce: 1
+  boostForce: 6
   maxBoostSpeed: 10
 --- !u!70 &1059652742
 CapsuleCollider2D:
@@ -14590,6 +14591,27 @@ CapsuleCollider2D:
   m_Offset: {x: 0.032812476, y: -0.023115106}
   m_Size: {x: 1.9886246, y: 0.95380163}
   m_Direction: 1
+--- !u!95 &1059652743
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1059652736}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 83487464c0e342243a21c16bdaf63c2b, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1090417595
 GameObject:
   m_ObjectHideFlags: 0

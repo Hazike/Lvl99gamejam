@@ -14188,7 +14188,7 @@ GameObject:
   - component: {fileID: 541227375}
   - component: {fileID: 541227376}
   - component: {fileID: 541227377}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Water Detector
   m_TagString: WaterDetector
   m_Icon: {fileID: 0}
@@ -14251,6 +14251,7 @@ MonoBehaviour:
   airGravity: 1
   oxygenSlider: {fileID: 12110512}
   oxygenDecreaseRate: 0.03
+  boostOxygenDecreaseRate: 0.2
   oxygenIncreaseRate: 1
   maxOxygenLevel: 100
 --- !u!1 &972096411
@@ -14571,6 +14572,8 @@ MonoBehaviour:
   turnForce: 4
   maxMoveSpeed: 6
   maxTurnSpeed: 90
+  boostForce: 1
+  maxBoostSpeed: 10
 --- !u!70 &1059652742
 CapsuleCollider2D:
   m_ObjectHideFlags: 0

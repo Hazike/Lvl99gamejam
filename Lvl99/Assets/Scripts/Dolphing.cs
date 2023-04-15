@@ -1,0 +1,103 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+public class Dolphing : MonoBehaviour
+{
+    Rigidbody2D myRigidbody;
+    [SerializeField] float moveForce = 1f;
+    [SerializeField] float turnForce = 1f;
+    [SerializeField] float maxMoveSpeed = 10f;
+    [SerializeField] float maxTurnSpeed = 10f;
+    bool isFacingRight = true;
+    Vector2 moveInput;
+    WaterDetection waterDetection;
+
+    void Start()
+    {
+        myRigidbody = GetComponent<Rigidbody2D>();
+        waterDetection = FindObjectOfType<WaterDetection>().GetComponent<WaterDetection>();
+    }
+
+    void Update()
+    {
+        Move();
+    }
+
+    void OnMove(InputValue value)
+    {
+        moveInput = value.Get<Vector2>();
+    }
+
+    void Move()
+    {
+        if (!waterDetection.GetIsOnWater())
+        {
+            return;
+        }
+        if (isFacingRight)
+        {
+            if(moveInput.x == 0)
+            {
+                if(moveInput.y > 0)
+                {
+                    myRigidbody.AddRelativeForce(new Vector2(moveInput.y * moveForce, 0));
+                }
+                else
+                {
+                    myRigidbody.AddRelativeForce(new Vector2(-moveInput.y * moveForce, 0));
+                }
+            }
+            else if(moveInput.x > 0)
+            {
+                myRigidbody.AddRelativeForce(new Vector2(moveInput.x * moveForce, 0));
+            }
+            myRigidbody.AddTorque(moveInput.y * turnForce);
+        }
+        else if (!isFacingRight)
+        {
+            if(moveInput.x == 0)
+            {
+                if(moveInput.y > 0)
+                {
+                    myRigidbody.AddRelativeForce(new Vector2(moveInput.y * moveForce, 0));
+                }
+                else
+                {
+                    myRigidbody.AddRelativeForce(new Vector2(-moveInput.y * moveForce, 0));
+                }
+            }
+            else if(moveInput.x < 0)
+            {
+                myRigidbody.AddRelativeForce(new Vector2(-moveInput.x * moveForce, 0));
+            }
+            myRigidbody.AddTorque(-moveInput.y * turnForce);
+        }
+        if (myRigidbody.velocity.magnitude > maxMoveSpeed)
+        {
+            myRigidbody.velocity = myRigidbody.velocity.normalized * maxMoveSpeed;
+        }
+        if (myRigidbody.angularVelocity > maxTurnSpeed)
+        {
+            myRigidbody.angularVelocity = maxTurnSpeed;
+        }
+        else if (myRigidbody.angularVelocity < -maxTurnSpeed)
+        {
+            myRigidbody.angularVelocity = -maxTurnSpeed;
+        }
+        if(moveInput.x > 0 && !isFacingRight && (transform.localEulerAngles.z >= 270 || transform.localEulerAngles.z <= 90))
+        {
+            Flip();
+        }
+        else if(moveInput.x < 0 && isFacingRight && (transform.localEulerAngles.z <= 270 && transform.localEulerAngles.z >= 90))
+        {
+            Flip();
+        }
+    }
+
+    void Flip()
+    {
+        isFacingRight = !isFacingRight;
+        transform.localScale = new Vector3(transform.localScale.x, -transform.localScale.y, transform.localScale.z);
+    }
+
+}

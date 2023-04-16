@@ -46,6 +46,7 @@ public class Dolphing : MonoBehaviour
     void Move()
     {
         totalMoveForce = isBoosting ? boostForce : moveForce;
+        totalMoveForce *= Time.deltaTime;
         totalMaxMoveSpeed = isBoosting ? maxBoostSpeed : maxMoveSpeed;
         if (!waterDetection.GetIsOnWater())
         {

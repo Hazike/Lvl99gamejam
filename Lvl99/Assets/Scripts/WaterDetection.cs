@@ -30,6 +30,7 @@ public class WaterDetection : MonoBehaviour
             oxygenLevel = Mathf.Min((oxygenLevel + oxygenIncreaseRate), maxOxygenLevel);
         }
         oxygenSlider.value = oxygenLevel/maxOxygenLevel;   
+        SetSliderColor();
     }
 
     void OnTriggerExit2D(Collider2D other)
@@ -58,5 +59,21 @@ public class WaterDetection : MonoBehaviour
     public float GetOxygenLevel()
     {
         return oxygenLevel;
+    }
+
+    void SetSliderColor()
+    {
+        if (oxygenLevel < 20)
+        {
+            oxygenSlider.fillRect.GetComponent<Image>().color = Color.red;
+        }
+        else if (oxygenLevel < 40)
+        {
+            oxygenSlider.fillRect.GetComponent<Image>().color = Color.yellow;
+        }
+        else
+        {
+            oxygenSlider.fillRect.GetComponent<Image>().color = Color.white;
+        }
     }
 }

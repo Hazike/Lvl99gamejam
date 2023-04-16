@@ -9,7 +9,6 @@ public class DolphinDetection : MonoBehaviour
     {
         if (other.gameObject.tag == "Player")
         {
-            Debug.Log("OnTriggerEnter2D"); 
             isOnDanger = true;
         }
     }
@@ -17,8 +16,7 @@ public class DolphinDetection : MonoBehaviour
     void OnTriggerExit2D(Collider2D other)
     {
         if (other.gameObject.tag == "Player")
-        {
-            Debug.Log("OnTriggerExit2D");   
+        {  
             isOnDanger = false;
         }
     }

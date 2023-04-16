@@ -10,6 +10,7 @@ public class Dolphing : MonoBehaviour
     [SerializeField] float maxTurnSpeed = 10f;
     [SerializeField] float boostForce = 1f;
     [SerializeField] float maxBoostSpeed = 10f;
+    Animator animator;
     float totalMoveForce;
     float totalMaxMoveSpeed;
     bool isFacingRight = true;
@@ -23,6 +24,7 @@ public class Dolphing : MonoBehaviour
     {
         myRigidbody = GetComponent<Rigidbody2D>();
         waterDetection = FindObjectOfType<WaterDetection>().GetComponent<WaterDetection>();
+        animator = GetComponent<Animator>();
     }
 
     void Update()
@@ -31,6 +33,20 @@ public class Dolphing : MonoBehaviour
         oxygenLevel = waterDetection.GetOxygenLevel();
         isOnWater = waterDetection.GetIsOnWater();
         isBoosting = oxygenLevel > 0 && isOnWater ? isBoosting : false;
+        if (isBoosting)
+        {
+
+            animator.SetFloat("Speed", 0.8f);
+
+        }
+        else
+        {
+            animator.SetFloat("Speed", 0.5f);
+        }
+        if (!isOnWater)
+        {
+            animator.SetFloat("Speed", 0f);
+        }
     }
 
     void OnMove(InputValue value)

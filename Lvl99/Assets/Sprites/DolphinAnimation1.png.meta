@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: fc93c0426f1561942a93867950aac4b6
+guid: 4f21a5c6d9683c74fa81dbb3d8794cb0
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -69,7 +69,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -101,11 +101,23 @@ TextureImporter:
     overridden: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: DolphinAnimation1_0
+      name: DolphinAnimation1 1_0
       rect:
         serializedVersion: 2
         x: 0
@@ -119,14 +131,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bb3cc8c8eebfd06419df84582e2fae95
-      internalID: 1554557630
+      spriteID: ba7b13a81fafb684580651d3e7b98a6e
+      internalID: 1874018073
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DolphinAnimation1_1
+      name: DolphinAnimation1 1_1
       rect:
         serializedVersion: 2
         x: 32
@@ -140,14 +152,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d486bc083603e5c43be7ad1ae3e82c68
-      internalID: 849512899
+      spriteID: c0801a9993607084eb160d4cdf989046
+      internalID: 1829059758
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DolphinAnimation1_2
+      name: DolphinAnimation1 1_2
       rect:
         serializedVersion: 2
         x: 64
@@ -161,14 +173,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9d93291bc4df4164083e35a58770d740
-      internalID: 2134399305
+      spriteID: e80edd680fa995c4e8d0d17ec516baa6
+      internalID: -1998986276
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DolphinAnimation1_3
+      name: DolphinAnimation1 1_3
       rect:
         serializedVersion: 2
         x: 96
@@ -182,14 +194,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 74d81e6271fd0ac42b94c7bb6b3c59be
-      internalID: -94806560
+      spriteID: 87f475ae599c5af4bb7b35724e832cbf
+      internalID: -23877618
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DolphinAnimation1_4
+      name: DolphinAnimation1 1_4
       rect:
         serializedVersion: 2
         x: 128
@@ -203,14 +215,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3a096ebe0505cc34ba702f47f841f60f
-      internalID: 621639439
+      spriteID: acb2c8c6b723ea94395778c076826203
+      internalID: 1178581017
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DolphinAnimation1_5
+      name: DolphinAnimation1 1_5
       rect:
         serializedVersion: 2
         x: 160
@@ -224,14 +236,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7bce0d62ad0d2b348ab2ec28df43dc2a
-      internalID: -480201460
+      spriteID: 2d4a5cbddbcd4d54aac875f8f23af0d1
+      internalID: -342676830
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DolphinAnimation1_6
+      name: DolphinAnimation1 1_6
       rect:
         serializedVersion: 2
         x: 192
@@ -245,14 +257,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 877a9dba56497674b86ef1a3ff48106b
-      internalID: 885023701
+      spriteID: b8bf5b91b35ad164a96e94a84d11d88e
+      internalID: 807460722
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: DolphinAnimation1_7
+      name: DolphinAnimation1 1_7
       rect:
         serializedVersion: 2
         x: 224
@@ -266,8 +278,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f9ee97a4b72939b4396fb46959546824
-      internalID: -631527030
+      spriteID: c3e7b2cff52d0104d8287b11cac18ca1
+      internalID: 1704112222
       vertices: []
       indices: 
       edges: []
@@ -283,14 +295,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      DolphinAnimation1_0: 1554557630
-      DolphinAnimation1_1: 849512899
-      DolphinAnimation1_2: 2134399305
-      DolphinAnimation1_3: -94806560
-      DolphinAnimation1_4: 621639439
-      DolphinAnimation1_5: -480201460
-      DolphinAnimation1_6: 885023701
-      DolphinAnimation1_7: -631527030
+      DolphinAnimation1 1_0: 1874018073
+      DolphinAnimation1 1_1: 1829059758
+      DolphinAnimation1 1_2: -1998986276
+      DolphinAnimation1 1_3: -23877618
+      DolphinAnimation1 1_4: 1178581017
+      DolphinAnimation1 1_5: -342676830
+      DolphinAnimation1 1_6: 807460722
+      DolphinAnimation1 1_7: 1704112222
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 0

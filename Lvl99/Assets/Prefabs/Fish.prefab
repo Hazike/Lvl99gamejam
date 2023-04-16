@@ -167,6 +167,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5517069132282553098, guid: a4f5906f0c1253b4f8b69a075d45a2a6, type: 3}
+      propertyPath: fleeForce
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5517069132282553098, guid: a4f5906f0c1253b4f8b69a075d45a2a6, type: 3}
+      propertyPath: maxMoveSpeed
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5517069132282553098, guid: a4f5906f0c1253b4f8b69a075d45a2a6, type: 3}
+      propertyPath: dolphinDetection
+      value: 
+      objectReference: {fileID: 7264525398405318264}
     - target: {fileID: 5517069132282553204, guid: a4f5906f0c1253b4f8b69a075d45a2a6, type: 3}
       propertyPath: m_Name
       value: Collision

@@ -25,7 +25,7 @@ SpriteAtlas:
       m_BuildTarget: DefaultTexturePlatform
       m_MaxTextureSize: 2048
       m_ResizeAlgorithm: 0
-      m_TextureFormat: -1
+      m_TextureFormat: 4
       m_TextureCompression: 2
       m_CompressionQuality: 50
       m_CrunchedCompression: 0
@@ -46,33 +46,33 @@ SpriteAtlas:
     packables:
     - {fileID: 2800000, guid: cbd8b5edefccc6c42ac2fe670a7b8948, type: 3}
     - {fileID: 2800000, guid: 7493277fb5f0f27418a6745d75b3dee1, type: 3}
-    - {fileID: 2800000, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
+    - {fileID: 2800000, guid: 4f21a5c6d9683c74fa81dbb3d8794cb0, type: 3}
     bindAsDefault: 1
     isAtlasV2: 0
     cachedData: {fileID: 0}
   m_MasterAtlas: {fileID: 0}
   m_PackedSprites:
-  - {fileID: -631527030, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
-  - {fileID: 885023701, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
-  - {fileID: -480201460, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
-  - {fileID: 621639439, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
-  - {fileID: -94806560, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
-  - {fileID: 2134399305, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
-  - {fileID: 849512899, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
-  - {fileID: 1554557630, guid: fc93c0426f1561942a93867950aac4b6, type: 3}
+  - {fileID: 807460722, guid: 4f21a5c6d9683c74fa81dbb3d8794cb0, type: 3}
+  - {fileID: 1704112222, guid: 4f21a5c6d9683c74fa81dbb3d8794cb0, type: 3}
+  - {fileID: 1178581017, guid: 4f21a5c6d9683c74fa81dbb3d8794cb0, type: 3}
+  - {fileID: -342676830, guid: 4f21a5c6d9683c74fa81dbb3d8794cb0, type: 3}
+  - {fileID: -1998986276, guid: 4f21a5c6d9683c74fa81dbb3d8794cb0, type: 3}
+  - {fileID: -23877618, guid: 4f21a5c6d9683c74fa81dbb3d8794cb0, type: 3}
+  - {fileID: 1874018073, guid: 4f21a5c6d9683c74fa81dbb3d8794cb0, type: 3}
+  - {fileID: 1829059758, guid: 4f21a5c6d9683c74fa81dbb3d8794cb0, type: 3}
   - {fileID: -1676724239, guid: cbd8b5edefccc6c42ac2fe670a7b8948, type: 3}
   - {fileID: 1793591096, guid: cbd8b5edefccc6c42ac2fe670a7b8948, type: 3}
   - {fileID: -1335257545, guid: cbd8b5edefccc6c42ac2fe670a7b8948, type: 3}
   - {fileID: 21300000, guid: 7493277fb5f0f27418a6745d75b3dee1, type: 3}
   m_PackedSpriteNamesToIndex:
-  - DolphinAnimation1_7
-  - DolphinAnimation1_6
-  - DolphinAnimation1_5
-  - DolphinAnimation1_4
-  - DolphinAnimation1_3
-  - DolphinAnimation1_2
-  - DolphinAnimation1_1
-  - DolphinAnimation1_0
+  - DolphinAnimation1 1_6
+  - DolphinAnimation1 1_7
+  - DolphinAnimation1 1_4
+  - DolphinAnimation1 1_5
+  - DolphinAnimation1 1_2
+  - DolphinAnimation1 1_3
+  - DolphinAnimation1 1_0
+  - DolphinAnimation1 1_1
   - Tileset_0
   - Tileset_1
   - Tileset_2

@@ -119,8 +119,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9677385eaa25b8f4cb6c3e3ef150f679
-      internalID: 720745116
+      spriteID: bb3cc8c8eebfd06419df84582e2fae95
+      internalID: 1554557630
       vertices: []
       indices: 
       edges: []
@@ -140,8 +140,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: dc40655adb33cf94796a416bb5cfa19e
-      internalID: -1075083924
+      spriteID: d486bc083603e5c43be7ad1ae3e82c68
+      internalID: 849512899
       vertices: []
       indices: 
       edges: []
@@ -161,8 +161,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2f0e2d92168b140498679c6d9fe65b44
-      internalID: 1969676055
+      spriteID: 9d93291bc4df4164083e35a58770d740
+      internalID: 2134399305
       vertices: []
       indices: 
       edges: []
@@ -182,8 +182,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: fb570124087714f43a1c591749f45662
-      internalID: 575044912
+      spriteID: 74d81e6271fd0ac42b94c7bb6b3c59be
+      internalID: -94806560
       vertices: []
       indices: 
       edges: []
@@ -203,8 +203,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2734c8b3a833cfd44881772bfb44e1b3
-      internalID: 1180948043
+      spriteID: 3a096ebe0505cc34ba702f47f841f60f
+      internalID: 621639439
       vertices: []
       indices: 
       edges: []
@@ -224,8 +224,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7ffcf0fadfc1b554bb15e60a1f881161
-      internalID: 1164006256
+      spriteID: 7bce0d62ad0d2b348ab2ec28df43dc2a
+      internalID: -480201460
       vertices: []
       indices: 
       edges: []
@@ -245,8 +245,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 793ffb3ca104b2843ba6909a2a628da9
-      internalID: 1386751060
+      spriteID: 877a9dba56497674b86ef1a3ff48106b
+      internalID: 885023701
       vertices: []
       indices: 
       edges: []
@@ -266,8 +266,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f577d2f5664b6a74b8ad0aa4ce5c6c83
-      internalID: 1539421086
+      spriteID: f9ee97a4b72939b4396fb46959546824
+      internalID: -631527030
       vertices: []
       indices: 
       edges: []
@@ -283,14 +283,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      DolphinAnimation1_0: 720745116
-      DolphinAnimation1_1: -1075083924
-      DolphinAnimation1_2: 1969676055
-      DolphinAnimation1_3: 575044912
-      DolphinAnimation1_4: 1180948043
-      DolphinAnimation1_5: 1164006256
-      DolphinAnimation1_6: 1386751060
-      DolphinAnimation1_7: 1539421086
+      DolphinAnimation1_0: 1554557630
+      DolphinAnimation1_1: 849512899
+      DolphinAnimation1_2: 2134399305
+      DolphinAnimation1_3: -94806560
+      DolphinAnimation1_4: 621639439
+      DolphinAnimation1_5: -480201460
+      DolphinAnimation1_6: 885023701
+      DolphinAnimation1_7: -631527030
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 0

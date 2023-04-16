@@ -36,9 +36,17 @@ public class WaterDetection : MonoBehaviour
     {
         if (other.gameObject.tag == "Water")
         {
-            isOnWater = !isOnWater;
-            Debug.Log(isOnWater);
-            GetComponentInParent<Rigidbody2D>().gravityScale = isOnWater ? 0 : airGravity;
+            isOnWater = false;
+            dolphing.GetComponent<Rigidbody2D>().gravityScale = airGravity;
+        }
+    }
+
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.gameObject.tag == "Water")
+        {
+            isOnWater = true;
+            dolphing.GetComponent<Rigidbody2D>().gravityScale = 0;
         }
     }
 

@@ -59,7 +59,7 @@ public class Fish : MonoBehaviour
     {
         if (other.gameObject.tag == "Water")
         {
-            Destroy(transform.parent.gameObject);
+            myRigidBody.velocity = -myRigidBody.velocity * 0.6f;
         }
     }
 

@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -29,7 +30,7 @@ public class WaterDetection : MonoBehaviour
         {
             oxygenLevel = Mathf.Min((oxygenLevel + oxygenIncreaseRate), maxOxygenLevel);
         }
-        oxygenSlider.value = oxygenLevel/maxOxygenLevel;   
+        oxygenSlider.value = oxygenLevel/maxOxygenLevel;
         SetSliderColor();
     }
 

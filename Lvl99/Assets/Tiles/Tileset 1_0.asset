@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: Tileset_1
+  m_Name: Tileset 1_0
   m_EditorClassIdentifier: 
-  m_Sprite: {fileID: 1793591096, guid: cbd8b5edefccc6c42ac2fe670a7b8948, type: 3}
+  m_Sprite: {fileID: -1425078879, guid: fe93eec0dbf9c0945bc55890f716b885, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1

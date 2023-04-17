@@ -44,6 +44,7 @@ public class Fish : MonoBehaviour
                 AddRandomForce();
             }
         }
+        RotateToDirection();
     }
 
     void OnTriggerEnter2D(Collider2D other)
@@ -72,5 +73,20 @@ public class Fish : MonoBehaviour
     {
         Vector2 force = new Vector2(Random.Range(-moveForce, moveForce), Random.Range(-moveForce, moveForce)); 
         myRigidBody.AddForce(force);
+    }
+
+    void RotateToDirection()
+    {
+        Vector2 direction = myRigidBody.velocity;
+        float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+        transform.rotation = Quaternion.AngleAxis(angle, Vector3.forward);
+        if (transform.rotation.eulerAngles.z > 90 && transform.rotation.eulerAngles.z < 270)
+        {
+            transform.localScale = new Vector3(1, -1, 1);
+        }
+        else
+        {
+            transform.localScale = new Vector3(1, 1, 1);
+        }
     }
 }

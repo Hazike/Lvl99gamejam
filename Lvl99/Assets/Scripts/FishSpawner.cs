@@ -26,7 +26,7 @@ public class FishSpawner : MonoBehaviour
 
     void SpawnFish()
     {
-        randomPosition = Random.insideUnitCircle * 5;
+        randomPosition = Random.insideUnitCircle * 3;
         int index = Random.Range(0, 100);
         if (index >= 30) index = 0;
         else index = 1;

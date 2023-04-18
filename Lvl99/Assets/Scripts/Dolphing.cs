@@ -10,6 +10,10 @@ public class Dolphing : MonoBehaviour
     [SerializeField] float maxTurnSpeed = 10f;
     [SerializeField] float boostForce = 1f;
     [SerializeField] float maxBoostSpeed = 10f;
+    [SerializeField] AudioSource boostSound;
+    [SerializeField] float maxBoostSound = 0.5f;
+    [SerializeField] AudioClip echoSound;
+    AudioSource audioSource;
     Animator animator;
     float totalMoveForce;
     float totalMaxMoveSpeed;
@@ -25,6 +29,7 @@ public class Dolphing : MonoBehaviour
         myRigidbody = GetComponent<Rigidbody2D>();
         waterDetection = FindObjectOfType<WaterDetection>().GetComponent<WaterDetection>();
         animator = GetComponent<Animator>();
+        audioSource = GetComponent<AudioSource>();
     }
 
     void Update()
@@ -57,6 +62,11 @@ public class Dolphing : MonoBehaviour
     void OnBoost(InputValue value)
     {
             isBoosting = value.isPressed;
+    }
+
+    void OnEcho()
+    {
+        audioSource.PlayOneShot(echoSound);
     }
 
     void Move()
@@ -125,6 +135,14 @@ public class Dolphing : MonoBehaviour
         else if(moveInput.x < 0 && isFacingRight && (transform.localEulerAngles.z <= 270 && transform.localEulerAngles.z >= 90))
         {
             Flip();
+        }
+        if (isBoosting)
+        {
+            boostSound.volume = maxBoostSound;
+        }
+        else
+        {
+            boostSound.volume = maxBoostSound/2;
         }
     }
 

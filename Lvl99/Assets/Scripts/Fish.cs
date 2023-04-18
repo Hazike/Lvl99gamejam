@@ -13,6 +13,8 @@ public class Fish : MonoBehaviour
     [SerializeField] int points = 1;
     float nextTime = 0f;
     [SerializeField] DolphinDetection dolphinDetection;
+    [SerializeField] AudioClip fishDieSound;
+    AudioSource audioSource;
     bool isOnDanger;
     Transform dolphinTransform;
 
@@ -21,6 +23,7 @@ public class Fish : MonoBehaviour
         myRigidBody = GetComponentInParent<Rigidbody2D>();
         gameSession = FindObjectOfType<GameSession>();
         dolphinTransform = FindObjectOfType<Dolphing>().transform;
+        audioSource = GetComponent<AudioSource>();
     }
 
     void Update()
@@ -68,6 +71,7 @@ public class Fish : MonoBehaviour
     {
         Destroy(transform.parent.gameObject);
         gameSession.AddScore(points);
+        AudioSource.PlayClipAtPoint(fishDieSound, Camera.main.transform.position);
     }
 
     void AddRandomForce()

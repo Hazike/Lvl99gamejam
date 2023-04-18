@@ -10,6 +10,7 @@ public class Fish : MonoBehaviour
     [SerializeField] float delay = 1f;
     [SerializeField] float fleeForce = 1f;
     [SerializeField] float maxMoveSpeed = 5f;
+    [SerializeField] int points = 1;
     float nextTime = 0f;
     [SerializeField] DolphinDetection dolphinDetection;
     bool isOnDanger;
@@ -66,7 +67,7 @@ public class Fish : MonoBehaviour
     void Die()
     {
         Destroy(transform.parent.gameObject);
-        gameSession.AddScore(1);
+        gameSession.AddScore(points);
     }
 
     void AddRandomForce()

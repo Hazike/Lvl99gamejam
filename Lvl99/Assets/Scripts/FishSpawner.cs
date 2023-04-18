@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class FishSpawner : MonoBehaviour
 {
-    [SerializeField] GameObject fishPrefab;
+    [SerializeField] GameObject[] fishPrefab;
     Dolphing dolphin;
     Vector2 randomPosition;
     [SerializeField] float delay = 10f;
@@ -27,7 +27,10 @@ public class FishSpawner : MonoBehaviour
     void SpawnFish()
     {
         randomPosition = Random.insideUnitCircle * 5;
-        Instantiate(fishPrefab, randomPosition, Quaternion.identity);
+        int index = Random.Range(0, 100);
+        if (index >= 30) index = 0;
+        else index = 1;
+        Instantiate(fishPrefab[index], randomPosition, Quaternion.identity);
     }
 
 }

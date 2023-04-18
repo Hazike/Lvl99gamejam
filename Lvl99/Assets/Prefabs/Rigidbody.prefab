@@ -118,5 +118,5 @@ MonoBehaviour:
   delay: 2
   fleeForce: 1
   maxMoveSpeed: 6
+  points: 1
   dolphinDetection: {fileID: 0}
-  dolphinTransform: {fileID: 0}

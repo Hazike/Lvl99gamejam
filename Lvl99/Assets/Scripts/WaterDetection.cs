@@ -11,6 +11,8 @@ public class WaterDetection : MonoBehaviour
     [SerializeField] float oxygenIncreaseRate = 40f;
 
     [SerializeField] float maxOxygenLevel = 100f;
+    [SerializeField] AudioSource bgSound;
+    [SerializeField] AudioSource wavesSound;
     float oxygenLevel = 100f;
     bool isOnWater = true;
     Dolphing dolphing;
@@ -40,6 +42,8 @@ public class WaterDetection : MonoBehaviour
         {
             isOnWater = false;
             dolphing.GetComponent<Rigidbody2D>().gravityScale = airGravity;
+            bgSound.Pause();
+            wavesSound.Play();
         }
     }
 
@@ -49,6 +53,8 @@ public class WaterDetection : MonoBehaviour
         {
             isOnWater = true;
             dolphing.GetComponent<Rigidbody2D>().gravityScale = 0;
+            bgSound.Play();
+            wavesSound.Pause();
         }
     }
 
